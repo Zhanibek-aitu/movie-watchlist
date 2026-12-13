@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Watchlist</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Movie Watchlist</h1>
+      <p>Track films you want to watch and rate the ones you have seen.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add a New Movie</h2>
+      <div id="error-box" class="error-box hidden"></div>
+
+      <form id="movie-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="title">Title</label>
+            <input type="text" id="title" placeholder="e.g. The Matrix" />
+          </div>
+
+          <div class="field">
+            <label for="genre">Genre</label>
+            <input type="text" id="genre" placeholder="e.g. Sci-Fi" />
+          </div>
+
+          <div class="field">
+            <label for="year">Year</label>
+            <input type="number" id="year" placeholder="e.g. 1999" />
+          </div>
+
+          <div class="field">
+            <label for="myRating">My Rating (1–10)</label>
+            <input type="number" id="myRating" placeholder="e.g. 9" />
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <label class="checkbox-label">
+            <input type="checkbox" id="watched" />
+            Already watched
+          </label>
+          <button type="submit">Add Movie</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>Movies</h2>
+        <div class="filter-group">
+          <label for="genre-filter">Filter by genre:</label>
+          <select id="genre-filter">
+            <option value="">All genres</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="movies-list" class="movies-grid"></div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

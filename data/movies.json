@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "2",
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "myRating": 10,
+    "watched": true
+  },
+  {
+    "id": "3",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "genre": "Sci-Fi",
+    "myRating": 8,
+    "watched": false
+  },
+  {
+    "id": "4",
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": "Crime",
+    "myRating": 10,
+    "watched": true
+  },
+  {
+    "id": "5",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "6",
+    "title": "Whiplash",
+    "year": 2014,
+    "genre": "Drama",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "7",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "myRating": 10,
+    "watched": false
+  },
+  {
+    "id": "8",
+    "title": "Spirited Away",
+    "year": 2001,
+    "genre": "Animation",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "a00919ba-c8fe-49cd-973d-9126f102f370",
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "myRating": 9,
+    "watched": true
+  }
+]
